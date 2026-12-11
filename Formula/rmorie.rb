@@ -16,7 +16,7 @@ class Rmorie < Formula
   desc "Observational inference in R: causal effects, surveys, space-time models"
   homepage "https://rootcoder007.github.io/rmorie/"
   url "https://github.com/rootcoder007/rmorie/archive/refs/tags/v1.5.7.tar.gz"
-  sha256 "51cdd4916421772809d4a7995b80fba02633e4252b6217f7306f178441d43e45"
+  sha256 "6c31abc61d28c3f005ce3d433286cd4b55ea501b3e1e3cbbd1ba1c049d6e0470"
   license "AGPL-3.0-or-later"
   head "https://github.com/rootcoder007/rmorie.git", branch: "main"
 
