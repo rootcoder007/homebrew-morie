@@ -1,13 +1,13 @@
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: GPL-2.0-or-later
 # Homebrew formula (macOS and Linux). publish.yml writes it to the tap
 # rootcoder007/homebrew-noqtis and homebrew-morie with the release tarball and its sha256;
 # `brew install --HEAD` builds main.
 class Noqtis < Formula
   desc "Post-quantum signing, KEMs and sealed input records in C11"
   homepage "https://github.com/rootcoder007/noqtis"
-  url "https://github.com/rootcoder007/noqtis/releases/download/v0.2.2/noqtis-0.2.2.tar.gz"
-  sha256 "e9710a5f453d2dfa7f0ef1f5634099f286675bee2e237bf329c25f94c92a1112"
-  license "Apache-2.0" => { with: "LLVM-exception" }
+  url "https://github.com/rootcoder007/noqtis/releases/download/v0.3.0/noqtis-0.3.0.tar.gz"
+  sha256 "0db22fd1c3c62d4778e242a125d9b2de79a3101b6767192ad4bb6e104ddc2e43"
+  license "GPL-2.0-or-later"
   head "https://github.com/rootcoder007/noqtis.git", branch: "main"
 
   depends_on "cmake" => [:build, :test]
