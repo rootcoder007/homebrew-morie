@@ -3,8 +3,8 @@ class Morie < Formula
 
   desc "Multi-domain scientific computing toolkit with the MRM framework"
   homepage "https://rootcoder007.github.io/morie/"
-  url "https://files.pythonhosted.org/packages/cf/21/8dd5b58348340dd44825f2a5c7aad00aefe14a37df08dac1733d50cfa576/morie-1.5.6.tar.gz"
-  sha256 "01c9ddce3ceaecc5e301924ae12a1ef904ecd5be951441ae797972ac8f4f3249"
+  url "https://files.pythonhosted.org/packages/fd/1c/a31b8f8638dbc38e828f8c1a67064ac6d6cd3dd1bfec9fccdd0cfcc4b7b4/morie-1.5.7.tar.gz"
+  sha256 "10e7868bb8c8e2f31e00dbd5a565c2373b0674e1cc21535825fe07bad4b5b473"
   license "AGPL-3.0-or-later"
 
   # Live PyPI version probe. Without this, `brew livecheck` falls back
