@@ -37,19 +37,21 @@ class Rmoriebricklayer < Formula
   link_overwrite "lib/R/*/site-library/rmoriebricklayer/*"
 
   def r_site_library
-    "R/#{Formula["r"].version.major_minor}/site-library"
+    r_version = Formula["r"].version.major_minor
+    "R/#{r_version}/site-library"
   end
 
   def install
     keg_lib = lib/r_site_library
     keg_lib.mkpath
+    shared_lib = HOMEBREW_PREFIX/"lib"/r_site_library
     # Build the release source that Homebrew downloaded and checksummed. Sibling MORIE
     # packages come from their own formulas' kegs; any CRAN package still missing is
     # installed into this keg first.
     (buildpath/"install.R").write <<~R
       options(timeout = max(3600, getOption("timeout")))
       keg <- "#{keg_lib}"
-      shared <- "#{HOMEBREW_PREFIX/"lib"/r_site_library}"
+      shared <- "#{shared_lib}"
       siblings <- character()
       .libPaths(c(keg, siblings[dir.exists(siblings)], if (dir.exists(shared)) shared))
       desc <- read.dcf("DESCRIPTION")
@@ -71,7 +73,7 @@ class Rmoriebricklayer < Formula
   def caveats
     <<~EOS
       rmoriebricklayer is linked into Homebrew R's site library:
-        #{HOMEBREW_PREFIX}/lib/R/#{Formula["r"].version.major_minor}/site-library
+        #{HOMEBREW_PREFIX}/lib/#{r_site_library}
       A copy installed there earlier with install.packages() is replaced by this one.
       After a minor R upgrade (for example 4.6 to 4.7), run `brew reinstall rmoriebricklayer`.
     EOS
