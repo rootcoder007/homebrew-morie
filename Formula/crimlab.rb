@@ -1,4 +1,5 @@
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026 Vansh Singh Ruhela (rootcoder007)
 # Homebrew formula (macOS and Linux) for the taps rootcoder007/crimlab
 # and rootcoder007/morie (the repositories homebrew-crimlab and
 # homebrew-morie):
@@ -9,9 +10,9 @@
 class Crimlab < Formula
   desc "Statistical toolkit for criminology and sociolegal research"
   homepage "https://crimlab.dev/"
-  url "https://github.com/rootcoder007/crimlab/releases/download/v0.0.4/crimlab-0.0.4.tar.gz"
-  sha256 "65010b01a71069f805b83c44655ff14388cc4ae7435e5d86407c2c4472c35e80"
-  license "Apache-2.0" => { with: "LLVM-exception" }
+  url "https://github.com/rootcoder007/crimlab/releases/download/v0.1.0/crimlab-0.1.0.tar.gz"
+  sha256 "0b096a3c8f4cbe355255cfa33d6d08dc0fe1496f600f0b0479f999605b74d9ef"
+  license "GPL-3.0-or-later"
   head "https://github.com/rootcoder007/crimlab.git", branch: "main"
 
   def install
